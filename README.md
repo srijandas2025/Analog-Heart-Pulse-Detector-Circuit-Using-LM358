@@ -12,6 +12,7 @@ The circuit works on the principle of **Photoplethysmography (PPG)**. When a fin
 A photodiode converts these variations into a small electrical signal. Since the signal is relatively weak, an LM358 operational amplifier is used to process and amplify it. The resulting output drives an LED, providing a visual indication of pulse activity.
 
 ## Circuit Working
+![Circuit Diagram ](Analog_Heart_Pulse_Detector_circuit_diagram.jpeg)
 
 The circuit can be understood in four main stages:
 
