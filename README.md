@@ -5,6 +5,7 @@ An experimental analog heart pulse detection circuit designed and built using an
 
 The objective of this project is to detect pulse-related changes in blood volume using an optical sensing technique and process the resulting signal entirely through analog circuitry, without using any microcontroller.
 
+
 ## Overview
 
 The circuit works on the principle of **Photoplethysmography (PPG)**. When a finger is placed near the IR transmitter and photodiode, infrared light interacts with the blood vessels beneath the skin. As the heart pumps blood, the blood volume in the finger changes slightly, causing variations in the amount of reflected infrared light.
